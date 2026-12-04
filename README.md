@@ -1,4 +1,4 @@
-﻿# CI/CD Workflow Anomaly Detection - Python Portfolio
+# CI/CD Workflow Anomaly Detection - Python Portfolio
 
 ## Overview
 
@@ -54,5 +54,12 @@ No company credentials, attendance records, internal meeting notes, or private i
 
 ## Academic Context
 
-Developed from work on AI-assisted CI/CD pipeline optimization for an attendance management system.
-The full academic thesis and supervisor-review materials are maintained separately in private repositories.
+This portfolio project is based on methods developed during my Bachelor of Engineering thesis at Oulu University of Applied Sciences (Oamk):
+
+**AI-Assisted CI/CD Pipeline Optimization for an Attendance Management System: A Case Study of iSign**
+
+The thesis investigates CI/CD pipeline performance, workflow anomaly detection using IQR and Isolation Forest, and evidence-based optimization opportunities.
+
+**Published thesis:** [Theseus permanent publication](https://urn.fi/URN:NBN:fi:amk-2026120336494)
+
+This repository provides a portfolio demonstration of selected analysis methods from the thesis using synthetic data. It does not contain company execution data, credentials, attendance records, or private infrastructure information.
